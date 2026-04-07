@@ -35,6 +35,7 @@ public class exercicios {
 
         switch (opcao) {
 
+            //ex1 e ex2
             case"1":
             System.out.println("Informe a base");
             double base = entrada.nextDouble();
@@ -50,12 +51,14 @@ public class exercicios {
             } else System.out.println("Valores inválidos, base e altura não podem ter valores iguais");
             break;
 
+            //ex3
             case"2":
                 System.out.println("Informe a temperatura em celsius");
                 float celsius = entrada.nextFloat();
                 System.out.println("Temperatura em Farenheit " +convtemp(celsius));
                 break;
 
+            //ex4
             case"3":
                 System.out.println("Informe a media do aluno");
                 float media= entrada.nextFloat();
